@@ -1,0 +1,57 @@
+<!DOCTYPE html> <!-- Indica al navegador que es un documento HTML5 -->
+<html lang="es"> <!-- Idioma principal del documento -->
+
+<head>
+    <meta charset="UTF-8" /> <!-- Soporte de caracteres latinos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Escala responsiva en móviles -->
+    <title>Home</title> <!-- Título que aparece en la pestaña del navegador -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header class="site-header"> <!-- Encabezado de la página -->
+        <nav class="nav"> <!-- Barra de navegación -->
+            <!-- Enlaces de navegación (anchor) -->
+            <div class="nav-left">
+                <a href="index.html">Home</a>
+                <a href="formulario/formulario.html">Cargar libro</a>
+                <a href="tabla/tabla.html">Mis libros</a>
+            </div>
+            <div id="linkLogin"class="nav-right">
+                <a href="login/login.html" class="btn-login-link">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="home" class="container"> <!-- Contenido principal -->
+        <h1 id="titulo-principal">Generos</h1> <!-- Título principal -->
+        <p id="parrafo-intro">Generos disponibles actualmente en el tracker</p> <!-- Párrafo -->
+
+        <section aria-labelledby="cards-heading"> <!-- Sección agrupada con nombre accesible para el elemento -->
+            <h2 id="cards-heading">Lista de géneros</h2> <!-- Título secundario -->
+            <div id="cards" class="cards"> <!-- Contenedor flexible -->
+            </div>
+        </section>
+        <div id="modal-demo" class="modal" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+            <!-- El role y aria son etiquetas de accesibilidad-->
+            <!-- Contenedor modal -->
+            <div class="modal__dialog"> <!-- Caja de diálogo -->
+                <h3 id="modal-title">Ejemplos del genero </h3>
+                <p>
+                    <ul id="listaModal">
+                        <!-- <li>Características del género...</li>-->
+                    </ul>
+                </p>
+                <a href="#" class="button button--ghost">Cerrar</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer"> <!-- Pie de página -->
+        <small>© 2025 Tracker de Lecturas — Hecho por Joaco y Lio</small>
+    </footer>
+    <script src="generos.js"></script>
+    <script src="index.js"></script> <!-- Vincula el JS -->
+</body>
+
+</html>
