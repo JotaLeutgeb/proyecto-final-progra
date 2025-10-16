@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    <title>Buscador | Tracker de Lecturas</title>
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="buscador.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="nav">
+            <div class="nav-left">
+                <a href="../index.html">Home</a>
+                <a href="../formulario/formulario.html">Cargar libro</a>
+                <a href="../tabla/tabla.html">Mis libros</a>
+                <a href="buscador.html" class="active">Buscador</a> </div>
+            <div class="nav-right">
+                <a href="../login/login.html" class="btn-login-link">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Buscador de Libros</h1>
+        <p>Busca en tu colección por título, autor o género.</p>
+
+        <form id="form-busqueda" class="form-busqueda">
+            <input type="search" id="input-busqueda" placeholder="Ej. El nombre del viento..." />
+            <button type="submit" class="button">Buscar</button>
+        </form>
+
+        <section id="resultados-container" class="resultados-container">
+            <p id="mensaje-busqueda">Escribe algo para empezar tu búsqueda.</p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <small>© 2025 Tracker de Lecturas — Hecho por Joaco y Lio</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabaseClient.js"></script>
+    <script src="buscador.js"></script>
+</body>
+</html>

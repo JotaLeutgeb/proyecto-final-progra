@@ -1,0 +1,53 @@
+/* Estilos para el formulario de búsqueda */
+.form-busqueda {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.form-busqueda input[type="search"] {
+    flex-grow: 1; /* El input ocupa el espacio disponible */
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 1rem;
+    color: #2b2119; /* Color de texto oscuro para que sea legible */
+}
+
+/* Contenedor de resultados */
+.resultados-container {
+    margin-top: 20px;
+}
+
+/* Tarjeta individual de resultado */
+.resultado-item {
+    background: #f9f4ef; /* Fondo crema de las cards */
+    color: #2b2119;      /* Texto oscuro */
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border: 1px solid #e2d5c3;
+}
+
+.resultado-item h3 {
+    margin: 0 0 8px 0;
+    color: #a67c52;
+}
+
+.resultado-item p {
+    margin: 4px 0;
+    font-size: 0.95rem;
+    color: #5a4636; /* Marrón medio */
+}
+
+.resultado-item span {
+    display: inline-block;
+    background: #d4a373;
+    color: #2b2119;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-right: 8px;
+}
