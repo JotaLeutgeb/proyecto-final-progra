@@ -17,6 +17,7 @@
     padding: 10px;                                /* Área cómoda para escribir */
     border-radius: 8px;                           /* Bordes redondeados */
     border: 1px solid #cbd5e1;                    /* Borde gris claro */
+    background-color: #f5ece3;
 }
 
 .form button[type="submit"] {                     /* Botón enviar dentro del form */

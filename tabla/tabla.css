@@ -1,4 +1,4 @@
-/* 🌰 Tabla cálida y elegante */
+/* Tabla cálida y elegante */
 .tabla {
     width: 100%;
     border-collapse: collapse;
@@ -13,8 +13,8 @@
 
 /* Encabezado */
 .tabla thead {
-    background: #4a3728;              /* Marrón oscuro del tema */
-    color: #f5ece3;                   /* Texto claro */
+    background: #d4a373;              /* Marrón oscuro del tema */
+    color: #2b2119;                   /* Texto claro */
     text-transform: uppercase;
     letter-spacing: 0.5px;
 }
@@ -27,7 +27,7 @@
     text-align: left;
 }
 
-/* Filas pares (efecto cebra cálido) */
+/* Filas pares */
 .tabla tbody tr:nth-child(even) {
     background: #ede1d2;
 }
@@ -53,7 +53,7 @@
     border-radius: 12px;
 }
 
-/* Evita quiebres incómodos en mobile */
+/* IA: Evita quiebres incómodos en mobile */
 .tabla td,
 .tabla th {
     white-space: nowrap;

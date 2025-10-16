@@ -149,3 +149,29 @@ body {
 @media (max-width: 480px) {
   .login-form { padding: 24px 16px; }
 }
+
+.btn-back {
+  /* Mismos colores que el botón de "Entrar" */
+  background: #d4a373;
+  color: #2b2119;
+  
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.2rem; /* Un poco más grande para que la flecha se vea bien */
+  line-height: 1;
+  
+  padding: 8px 12px; /* Un padding cómodo pero discreto */
+  border-radius: 8px; /* Mismo borde que los botones e inputs */
+  
+  /* Esto evita que ocupe todo el ancho (ya que está en un flex-column) */
+  align-self: flex-start; 
+  
+  /* Misma transición que el botón de "Entrar" */
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.btn-back:hover {
+  /* Mismo hover que el botón de "Entrar" */
+  background: #c68a55;
+  transform: translateY(-2px);
+}
